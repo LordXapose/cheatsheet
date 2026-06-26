@@ -9,7 +9,7 @@ Example IPs: SNMP host `192.168.1.50`, DC `192.168.1.10`, domain `corp.local`, u
 
 ### Discover
 ```bash
-nmap -sU -p 161 --open 192.168.1.0/24      # UDP scan: find hosts with port 161 open
+nmap -sU -p 161 --open 192.168.1.0      # UDP scan: find hosts with port 161 open
 onesixtyone 192.168.1.0/24 public          # fast sweep: find agents answering to "public"
 ```
 
