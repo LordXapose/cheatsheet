@@ -1,4 +1,4 @@
-# SNMP & LDAP Enumeration — Cheat Sheet
+# SNMP & LDAP Enumeration  Cheat Sheet
 
 Quick reference. Authorized targets only. Each line is `command` → what it does.
 Example IPs: SNMP host `192.168.1.50`, DC `192.168.1.10`, domain `corp.local`, user `jdoe:Spring2024`.
